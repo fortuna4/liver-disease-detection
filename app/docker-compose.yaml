@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  liver-app-sapunov:
+    build: .
+    ports:
+      - "8502:8501"
+    volumes:
+      - ./:/app
